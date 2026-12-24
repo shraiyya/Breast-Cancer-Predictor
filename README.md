@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [srimanikantapalakollu/Breast-Cancer-Predictor](https://github.com/srimanikantapalakollu/Breast-Cancer-Predictor). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Breast Cancer Prediction
 > Predicts whether the type of breast cancer is Malignant or Benign
 
